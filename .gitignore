@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+dist/
+build/
+*.egg-info/
+
+# The repository root ignores *.log; these CI log fixtures are committed example inputs.
+!examples/pytest_failure.log
+!examples/gha_warning.log
+!examples/lint_failure.log
