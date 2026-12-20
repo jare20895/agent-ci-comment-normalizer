@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /home/runner/work/workflow-linter/workflow-linter
+collected 13 items
+
+tests/test_parser.py ............F                                      [100%]
+
+=================================== FAILURES ===================================
+____________________________ test_requires_job_name ____________________________
+
+    def test_requires_job_name():
+>       assert lint_workflow({"jobs": {"build": {}}}) == ["missing job name"]
+E       AssertionError: assert [] == ['missing job name']
+
+tests/test_parser.py:42: AssertionError
+========================= 1 failed, 12 passed in 3.21s =========================
+Error: Process completed with exit code 1.

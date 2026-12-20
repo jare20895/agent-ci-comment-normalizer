@@ -1,0 +1,6 @@
+##[group]Run python -m pytest -q
+::warning::cache miss for key linux-py310
+..................                                                       [100%]
+======================== 18 passed, 1 warning in 5.10s =========================
+##[endgroup]
+Post job cleanup.

@@ -1,0 +1,19 @@
+{
+  "source": "gha_warning.log",
+  "status": "passed",
+  "headline": "CI passed with 18 passing checks and 1 warning.",
+  "duration": "5.10s",
+  "counts": {
+    "passed": 18,
+    "warning": 1
+  },
+  "failures": [],
+  "warnings": [
+    "cache miss for key linux-py310"
+  ],
+  "actions": [
+    "Post the compact summary to the PR thread and keep the raw log as supporting detail."
+  ],
+  "raw_line_count": 6,
+  "normalized_line_count": 6
+}

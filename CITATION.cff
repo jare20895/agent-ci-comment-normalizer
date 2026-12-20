@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: agent-ci-comment-normalizer
+abstract: "Converts noisy CI output into compact summaries agents can act on."
+authors:
+  - name: "Justin Are"
+license: MIT
+repository-code: https://github.com/jare20895/agent-ci-comment-normalizer
